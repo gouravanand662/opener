@@ -29,7 +29,7 @@ object FileHandoff {
 
     private fun launchChooser(context: Context, intent: Intent, title: String) {
         val chooser = Intent.createChooser(intent, title)
-            // Don't offer Opener itself — that would just loop back here.
+            // Don't offer OpenLite itself — that would just loop back here.
             .putExtra(
                 Intent.EXTRA_EXCLUDE_COMPONENTS,
                 arrayOf(ComponentName(context, MainActivity::class.java)),

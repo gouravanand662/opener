@@ -42,7 +42,7 @@ fun HomeScreen(loading: Boolean, error: String?, onPickFile: () -> Unit) {
             verticalArrangement = Arrangement.spacedBy(16.dp),
         ) {
             Spacer(Modifier.height(24.dp))
-            Text("Opener", style = MaterialTheme.typography.displaySmall, fontWeight = FontWeight.Bold)
+            Text("OpenLite", style = MaterialTheme.typography.displaySmall, fontWeight = FontWeight.Bold)
             Text(
                 "Open the files your phone says it can't.",
                 style = MaterialTheme.typography.titleMedium,
@@ -71,8 +71,8 @@ fun HomeScreen(loading: Boolean, error: String?, onPickFile: () -> Unit) {
             }
 
             Text(
-                "Tip: when you tap a file in WhatsApp, Gmail or your Files app, choose Opener.\n" +
-                    "Your files never leave your phone — Opener works fully offline.",
+                "Tip: when you tap a file in WhatsApp, Gmail or your Files app, choose OpenLite.\n" +
+                    "Your files never leave your phone — OpenLite works fully offline.",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )

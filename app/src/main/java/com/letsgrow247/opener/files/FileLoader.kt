@@ -23,7 +23,7 @@ data class OpenedFile(
 }
 
 class FileTooLargeException(limitBytes: Long) :
-    IOException("This file is bigger than ${limitBytes / (1024 * 1024)} MB, which Opener can't handle yet.")
+    IOException("This file is bigger than ${limitBytes / (1024 * 1024)} MB, which OpenLite can't handle yet.")
 
 object FileLoader {
     const val MAX_FILE_BYTES = 300L * 1024 * 1024

@@ -41,7 +41,7 @@ fun IWorkViewer(file: OpenedFile) {
             if (p == null) {
                 MessageBox(
                     "No preview inside",
-                    "This $appName file was saved without a preview, so Opener can't show it yet.",
+                    "This $appName file was saved without a preview, so OpenLite can't show it yet.",
                     actionLabel = "Open in another app",
                     onAction = { FileHandoff.openInAnotherApp(context, file) },
                 )

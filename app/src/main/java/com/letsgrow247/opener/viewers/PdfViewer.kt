@@ -65,7 +65,7 @@ private class PdfDocument(file: File) : AutoCloseable {
         PdfRenderer(fd)
     } catch (e: SecurityException) {
         fd.close()
-        throw IOException("This PDF is password-protected. Opener can't open protected PDFs yet.")
+        throw IOException("This PDF is password-protected. OpenLite can't open protected PDFs yet.")
     } catch (e: Throwable) {
         fd.close()
         throw IOException("This PDF looks damaged and can't be opened.")

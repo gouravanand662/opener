@@ -14,9 +14,9 @@ fun UnsupportedViewer(file: OpenedFile, kind: FileKind) {
     val context = LocalContext.current
     val type = file.extension.uppercase().ifEmpty { "Unknown" }
     val message = if (kind == FileKind.OFFICE) {
-        "Opener doesn't show $type files yet. Apps like Google Docs, Sheets or Slides can open it."
+        "OpenLite doesn't show $type files yet. Apps like Google Docs, Sheets or Slides can open it."
     } else {
-        "Opener doesn't recognise this kind of file yet."
+        "OpenLite doesn't recognise this kind of file yet."
     }
     MessageBox(
         title = "$type file · ${formatSize(file.size)}",

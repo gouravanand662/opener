@@ -41,7 +41,7 @@ fun OpenerApp(incomingUri: MutableState<Uri?>) {
             } catch (e: CancellationException) {
                 throw e
             } catch (e: SecurityException) {
-                error = "Opener wasn't allowed to read this file. Go back to the app it came from and open it again."
+                error = "OpenLite wasn't allowed to read this file. Go back to the app it came from and open it again."
             } catch (e: java.io.FileNotFoundException) {
                 error = "This file no longer exists, or the app that sent it has closed it."
             } catch (e: FileTooLargeException) {

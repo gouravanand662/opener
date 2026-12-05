@@ -32,7 +32,7 @@ class MainActivity : ComponentActivity() {
         }
     }
 
-    // If Opener is already open and the user taps another file, Android delivers it here.
+    // If OpenLite is already open and the user taps another file, Android delivers it here.
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         intent.fileUri()?.let { incomingUri.value = it }
