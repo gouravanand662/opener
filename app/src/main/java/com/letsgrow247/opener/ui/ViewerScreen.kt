@@ -1,4 +1,4 @@
-package com.opener.app.ui
+package com.letsgrow247.opener.ui
 
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
@@ -22,17 +22,17 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.style.TextOverflow
-import com.opener.app.files.FileHandoff
-import com.opener.app.files.FileKind
-import com.opener.app.files.FileTypes
-import com.opener.app.files.OpenedFile
-import com.opener.app.viewers.CsvViewer
-import com.opener.app.viewers.ImageViewer
-import com.opener.app.viewers.IWorkViewer
-import com.opener.app.viewers.PdfViewer
-import com.opener.app.viewers.TextViewer
-import com.opener.app.viewers.UnsupportedViewer
-import com.opener.app.viewers.ZipViewer
+import com.letsgrow247.opener.files.FileHandoff
+import com.letsgrow247.opener.files.FileKind
+import com.letsgrow247.opener.files.FileTypes
+import com.letsgrow247.opener.files.OpenedFile
+import com.letsgrow247.opener.viewers.CsvViewer
+import com.letsgrow247.opener.viewers.ImageViewer
+import com.letsgrow247.opener.viewers.IWorkViewer
+import com.letsgrow247.opener.viewers.PdfViewer
+import com.letsgrow247.opener.viewers.TextViewer
+import com.letsgrow247.opener.viewers.UnsupportedViewer
+import com.letsgrow247.opener.viewers.ZipViewer
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

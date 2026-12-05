@@ -1,4 +1,4 @@
-package com.opener.app.ui
+package com.letsgrow247.opener.ui
 
 import android.net.Uri
 import androidx.activity.compose.BackHandler
@@ -14,9 +14,9 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.platform.LocalContext
-import com.opener.app.files.FileLoader
-import com.opener.app.files.FileTooLargeException
-import com.opener.app.files.OpenedFile
+import com.letsgrow247.opener.files.FileLoader
+import com.letsgrow247.opener.files.FileTooLargeException
+import com.letsgrow247.opener.files.OpenedFile
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.launch
 

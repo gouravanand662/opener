@@ -1,4 +1,4 @@
-package com.opener.app.files
+package com.letsgrow247.opener.files
 
 enum class FileKind { PDF, IMAGE, TEXT, JSON, CSV, ZIP, IWORK, OFFICE, UNKNOWN }
 

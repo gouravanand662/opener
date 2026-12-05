@@ -1,4 +1,4 @@
-package com.opener.app.viewers
+package com.letsgrow247.opener.viewers
 
 import android.graphics.Bitmap
 import android.graphics.Color
@@ -37,10 +37,10 @@ import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.dp
-import com.opener.app.ui.Load
-import com.opener.app.ui.LoadingBox
-import com.opener.app.ui.MessageBox
-import com.opener.app.ui.rememberLoad
+import com.letsgrow247.opener.ui.Load
+import com.letsgrow247.opener.ui.LoadingBox
+import com.letsgrow247.opener.ui.MessageBox
+import com.letsgrow247.opener.ui.rememberLoad
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers

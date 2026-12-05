@@ -1,4 +1,4 @@
-package com.opener.app
+package com.letsgrow247.opener
 
 import android.content.Intent
 import android.net.Uri
@@ -9,9 +9,9 @@ import androidx.activity.enableEdgeToEdge
 import androidx.core.content.IntentCompat
 import androidx.compose.runtime.mutableStateOf
 import androidx.lifecycle.lifecycleScope
-import com.opener.app.files.FileLoader
-import com.opener.app.ui.OpenerApp
-import com.opener.app.ui.OpenerTheme
+import com.letsgrow247.opener.files.FileLoader
+import com.letsgrow247.opener.ui.OpenerApp
+import com.letsgrow247.opener.ui.OpenerTheme
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 

@@ -1,4 +1,4 @@
-package com.opener.app.ui
+package com.letsgrow247.opener.ui
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column

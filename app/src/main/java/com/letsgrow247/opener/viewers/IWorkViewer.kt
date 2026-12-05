@@ -1,4 +1,4 @@
-package com.opener.app.viewers
+package com.letsgrow247.opener.viewers
 
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -6,14 +6,14 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
-import com.opener.app.files.FileHandoff
-import com.opener.app.files.FileTypes
-import com.opener.app.files.OpenedFile
-import com.opener.app.ui.InfoBanner
-import com.opener.app.ui.Load
-import com.opener.app.ui.LoadingBox
-import com.opener.app.ui.MessageBox
-import com.opener.app.ui.rememberLoad
+import com.letsgrow247.opener.files.FileHandoff
+import com.letsgrow247.opener.files.FileTypes
+import com.letsgrow247.opener.files.OpenedFile
+import com.letsgrow247.opener.ui.InfoBanner
+import com.letsgrow247.opener.ui.Load
+import com.letsgrow247.opener.ui.LoadingBox
+import com.letsgrow247.opener.ui.MessageBox
+import com.letsgrow247.opener.ui.rememberLoad
 
 /**
  * Apple Pages / Numbers / Keynote files are ZIP archives. Apple saves a ready-made preview inside

@@ -1,4 +1,4 @@
-package com.opener.app.files
+package com.letsgrow247.opener.files
 
 import android.content.ActivityNotFoundException
 import android.content.ComponentName
@@ -7,6 +7,7 @@ import android.content.Intent
 import android.webkit.MimeTypeMap
 import android.widget.Toast
 import androidx.core.content.FileProvider
+import com.letsgrow247.opener.MainActivity
 
 /** Passing our cached copy on to other apps. */
 object FileHandoff {
@@ -31,7 +32,7 @@ object FileHandoff {
             // Don't offer Opener itself — that would just loop back here.
             .putExtra(
                 Intent.EXTRA_EXCLUDE_COMPONENTS,
-                arrayOf(ComponentName(context, "${context.packageName}.MainActivity")),
+                arrayOf(ComponentName(context, MainActivity::class.java)),
             )
         try {
             context.startActivity(chooser)

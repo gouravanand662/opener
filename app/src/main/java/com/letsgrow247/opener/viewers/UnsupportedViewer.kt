@@ -1,12 +1,12 @@
-package com.opener.app.viewers
+package com.letsgrow247.opener.viewers
 
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.platform.LocalContext
-import com.opener.app.files.FileHandoff
-import com.opener.app.files.FileKind
-import com.opener.app.files.OpenedFile
-import com.opener.app.ui.MessageBox
-import com.opener.app.ui.formatSize
+import com.letsgrow247.opener.files.FileHandoff
+import com.letsgrow247.opener.files.FileKind
+import com.letsgrow247.opener.files.OpenedFile
+import com.letsgrow247.opener.ui.MessageBox
+import com.letsgrow247.opener.ui.formatSize
 
 /** Never a dead end: explain what the file is and offer the next best step. */
 @Composable

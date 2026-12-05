@@ -1,4 +1,4 @@
-package com.opener.app.ui
+package com.letsgrow247.opener.ui
 
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme

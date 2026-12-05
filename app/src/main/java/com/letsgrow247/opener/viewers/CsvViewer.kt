@@ -1,4 +1,4 @@
-package com.opener.app.viewers
+package com.letsgrow247.opener.viewers
 
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
@@ -20,13 +20,13 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import com.opener.app.files.FileLoader
-import com.opener.app.files.OpenedFile
-import com.opener.app.ui.InfoBanner
-import com.opener.app.ui.Load
-import com.opener.app.ui.LoadingBox
-import com.opener.app.ui.MessageBox
-import com.opener.app.ui.rememberLoad
+import com.letsgrow247.opener.files.FileLoader
+import com.letsgrow247.opener.files.OpenedFile
+import com.letsgrow247.opener.ui.InfoBanner
+import com.letsgrow247.opener.ui.Load
+import com.letsgrow247.opener.ui.LoadingBox
+import com.letsgrow247.opener.ui.MessageBox
+import com.letsgrow247.opener.ui.rememberLoad
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
