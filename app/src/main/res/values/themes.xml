@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Only used for the split second before Compose draws. Uses the platform theme,
+         so we don't need the AppCompat library (saves size). -->
+    <style name="Theme.Opener" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
